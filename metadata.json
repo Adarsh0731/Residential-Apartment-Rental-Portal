@@ -1,0 +1,6 @@
+{
+  "name": "Residential Apartment Rental Portal",
+  "description": "A comprehensive full-stack apartment rental platform featuring a Resident App for browsing flats, booking amenities, and viewing lease status, alongside an Admin Portal for tower, unit, and payment management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
